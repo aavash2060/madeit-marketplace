@@ -1,0 +1,72 @@
+/* === Privacy Policy Page Styling === */
+.privacy-policy-page {
+    background-color: #fffdf9;
+    padding: 60px 20px;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    max-width: 1000px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+  
+  .privacy-policy-page h1 {
+    font-size: 36px;
+    color: #b85c38;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .privacy-policy-page h2 {
+    font-size: 22px;
+    color: #7f5539;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f4e2d8;
+    padding-bottom: 5px;
+  }
+  
+  .privacy-policy-page p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .privacy-policy-page ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .privacy-policy-page ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+  
+  .privacy-policy-page a {
+    color: #b85c38;
+    text-decoration: underline;
+  }
+  
+  .privacy-policy-page a:hover {
+    color: #e07a5f;
+    text-decoration: none;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .privacy-policy-page {
+      padding: 40px 15px;
+    }
+  
+    .privacy-policy-page h1 {
+      font-size: 28px;
+    }
+  
+    .privacy-policy-page h2 {
+      font-size: 20px;
+    }
+  
+    .privacy-policy-page p,
+    .privacy-policy-page ul li {
+      font-size: 15px;
+    }
+  }
+  

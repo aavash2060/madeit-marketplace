@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Category Toggle Test</title>
+  <style>
+    .hidden {
+      display: none !important;
+    }
+    #categoryToggle {
+      cursor: pointer;
+      font-size: 18px;
+      background: none;
+      border: none;
+      padding: 8px 16px;
+      font-weight: bold;
+    }
+    .category-nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      background: #eee;
+      width: 200px;
+    }
+    .category-nav ul li {
+      padding: 8px 12px;
+      border-bottom: 1px solid #ccc;
+    }
+    .category-nav ul li a {
+      text-decoration: none;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+<button id="categoryToggle">☰ Categories</button>
+
+<nav id="categoryNav" class="category-nav hidden">
+  <ul>
+    <li><a href="#">All</a></li>
+    <li><a href="#">Free Shipping</a></li>
+    <li><a href="#">New Arrivals</a></li>
+    <li><a href="#">Artisan Meetups</a></li>
+  </ul>
+</nav>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.getElementById("categoryToggle");
+    const nav = document.getElementById("categoryNav");
+
+    toggle.addEventListener("click", function () {
+      nav.classList.toggle("hidden");
+      if (toggle.textContent.includes("☰")) {
+        toggle.textContent = "✕ Categories";
+      } else {
+        toggle.textContent = "☰ Categories";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

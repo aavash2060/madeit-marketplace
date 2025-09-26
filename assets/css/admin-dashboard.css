@@ -1,0 +1,252 @@
+/* ===========================
+   Admin Dashboard (cleaned)
+   =========================== */
+   .admin-dashboard{
+    padding:2rem;
+    background:#f8f9fa;
+    min-height:100vh;
+  }
+  
+  /* Header: row on desktop, stacks on mobile */
+  .dashboard-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem 1.25rem;
+    margin-bottom:1.5rem;
+    text-align:left;
+  }
+  .dashboard-header h1{
+    margin:0 0 .25rem 0;
+    font-size:clamp(1.6rem, 2vw + 1rem, 2.2rem);
+    line-height:1.2;
+    color:#111827; /* slate-900 */
+  }
+  
+  /* ---- Header quick links (chips) ---- */
+  .admin-dashboard .section-links{
+    display:flex;
+    align-items:center;
+    gap:.75rem;
+    flex-wrap:wrap;
+  }
+  .admin-dashboard .btn-link{
+    appearance:none;
+    display:inline-flex;
+    align-items:center;
+    gap:.5rem;
+    padding:.6rem .9rem;
+    background:#fff;
+    color:#0f172a;
+    border:1px solid #e5e7eb;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    font-size:.95rem;
+    line-height:1.2;
+    white-space:nowrap;
+    box-shadow:0 1px 2px rgba(16,24,40,.04);
+    transition:border-color .2s ease, box-shadow .2s ease, transform .06s ease;
+  }
+  .admin-dashboard .btn-link:hover{
+    border-color:#cbd5e1;
+    box-shadow:0 2px 6px rgba(16,24,40,.08);
+    transform:translateY(-1px);
+  }
+  .admin-dashboard .btn-link:active{
+    transform:translateY(0);
+    box-shadow:0 1px 2px rgba(16,24,40,.05);
+  }
+  .admin-dashboard .btn-link:focus-visible{
+    outline:2px solid transparent;
+    box-shadow:0 0 0 3px rgba(0,123,255,.25);
+    border-color:#93c5fd;
+  }
+  /* Optional highlight for a primary link */
+  .admin-dashboard .btn-link.is-primary{
+    border-color:#007bff;
+    color:#0b3f8f;
+    background:linear-gradient(0deg, rgba(0,123,255,.06), rgba(0,123,255,.06)), #fff;
+  }
+  .admin-dashboard .btn-link.is-primary:hover{ border-color:#0a66d6; }
+  
+  /* Stats: responsive grid */
+  .dashboard-stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:1rem 1.25rem;
+    margin-bottom:2rem;
+  }
+  .stat-card{
+    flex:1 1 250px;
+    background:#fff;
+    padding:1.5rem;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.05);
+    transition:transform .3s ease;
+  }
+  .stat-card:hover{ transform:translateY(-4px) }
+  .stat-card h2{
+    font-size:2.2rem;
+    color:#007bff;
+    margin-bottom:.5rem;
+  }
+  
+  /* Quick Actions */
+  .dashboard-actions{ text-align:center }
+  .dashboard-actions h3{
+    font-size:1.8rem;
+    margin-bottom:1.5rem;
+  }
+  .action-buttons{
+    display:flex; flex-wrap:wrap; justify-content:center; gap:1rem;
+  }
+  .action-buttons .btn{
+    padding:.75rem 1.5rem;
+    border:none; background:#007bff; color:#fff;
+    border-radius:8px; font-weight:700; text-decoration:none;
+    transition:background .3s;
+  }
+  .action-buttons .btn:hover{ background:#0056b3 }
+  
+  /* ===========================
+     Admin Section (lists/pages)
+     =========================== */
+  .admin-section{
+    padding:30px;
+    background:#f9f9f9;
+    min-height:100vh;
+  }
+  .admin-section h1{
+    font-size:28px;
+    margin-bottom:10px;
+    color:#333;
+  }
+  .admin-section p{
+    font-size:14px;
+    color:#666;
+    margin-bottom:25px;
+  }
+  
+  /* Tables */
+  .admin-table{
+    width:100%; border-collapse:collapse; background:#fff;
+    box-shadow:0 0 10px rgba(0,0,0,.05);
+    border-radius:8px; overflow:hidden;
+    font-size:14px;
+  }
+  .admin-table th,.admin-table td{
+    padding:12px 16px; border-bottom:1px solid #eee; text-align:left; white-space:nowrap; color:#333;
+  }
+  .admin-table th{ background:#f1f1f1; font-weight:600 }
+  .admin-table tr:hover{ background:#fdfdfd }
+  
+  /* Tiny buttons for table actions */
+  .btn-sm{
+    display:inline-block; padding:6px 10px; font-size:13px; color:#fff;
+    background:#007bff; text-decoration:none; border-radius:4px;
+    margin-right:6px; margin-top:5px; transition:background .2s;
+  }
+  .btn-sm:hover{ background:#0056b3 }
+  .btn-sm.red{ background:#dc3545 }
+  .btn-sm.red:hover{ background:#c82333 }
+  
+  /* Status chips */
+  .badge{
+    display:inline-block; padding:5px 10px; font-size:12px;
+    border-radius:20px; font-weight:500; text-transform:capitalize;
+  }
+  .badge.green  { background:#d4edda; color:#155724 }
+  .badge.orange { background:#fff3cd; color:#856404 }
+  .badge.red    { background:#f8d7da; color:#721c24 }
+  
+  /* Filters / forms */
+  .admin-form{
+    background:#fff; padding:20px; border-radius:10px;
+    box-shadow:0 1px 4px rgba(0,0,0,.06);
+    display:flex; flex-wrap:wrap; gap:15px; align-items:flex-end;
+  }
+  .admin-form label{ font-size:14px; display:flex; flex-direction:column }
+  .admin-form input,
+  .admin-form select{
+    padding:10px; border:1px solid #ccc; border-radius:6px; font-size:14px; margin-top:6px;
+  }
+  .admin-form input[type="date"]{ padding:6px 10px }
+  
+  /* Messages */
+  .success-msg{ color:green; font-weight:700; margin-bottom:10px }
+  .error-msg{ color:red; font-weight:700; margin-bottom:10px }
+  .success{ color:green; background:#e6ffe6; padding:10px; border:1px solid green; border-radius:5px }
+  .error{ color:red; background:#ffe6e6; padding:10px; border:1px solid red; border-radius:5px }
+  
+  /* ===========================
+     View Order / Cards / Utilities
+     =========================== */
+  .order-header{ display:grid; grid-template-columns:1.2fr 1fr; gap:16px; margin-bottom:18px }
+  .card{ background:#fff; border:1px solid #eee; border-radius:10px; padding:14px }
+  .card h3{ margin:0 0 8px 0 }
+  .meta{ color:#6B7280; font-size:13px }
+  .actions form{ display:inline }
+  .actions .btn-sm{ margin-right:6px; margin-bottom:6px }
+  
+  .items-table{ width:100%; border-collapse:collapse; margin-top:6px }
+  .items-table th,.items-table td{ padding:10px; border-bottom:1px solid #eee; text-align:left; vertical-align:middle }
+  .items-table img{ width:56px; height:56px; object-fit:cover; border-radius:8px; border:1px solid #f0f0f0 }
+  
+  .summary-box{ max-width:360px }
+  .summary-row{ display:flex; justify-content:space-between; margin:6px 0 }
+  .summary-total{ font-weight:700; font-size:18px; border-top:1px dashed #ddd; padding-top:8px; margin-top:4px }
+  
+  .toolbar{ margin:10px 0 14px; display:flex; gap:10px; flex-wrap:wrap }
+  .btn-outline{ display:inline-block; padding:6px 10px; border:1px solid #ddd; border-radius:6px; text-decoration:none; color:#111 }
+  .btn-outline:hover{ background:#f8f8f8 }
+  
+  .table{ width:100%; border-collapse:collapse }
+  .table th,.table td{ padding:10px; border-bottom:1px solid #eee; text-align:left; vertical-align:middle }
+  .table th{ font-weight:600; color:#374151 }
+  
+  /* KPI blocks (optional) */
+  .kpi-grid{ display:grid; grid-template-columns:repeat(6,1fr); gap:12px }
+  .kpi{ background:#fff; border:1px solid #eee; border-radius:12px; padding:14px }
+  .kpi h2{ margin:0 }
+  .kpi p{ margin:4px 0 0; color:#6B7280 }
+  .kpi-grid.secondary{ grid-template-columns:repeat(3,1fr); margin-top:12px }
+  
+  /* ===========================
+     Responsive
+     =========================== */
+  @media (max-width: 1024px){
+    .admin-dashboard .section-links{ justify-content:flex-start; }
+  }
+  @media (max-width: 990px){
+    .order-header{ grid-template-columns:1fr }
+    .kpi-grid{ grid-template-columns:repeat(3,1fr) }
+  }
+  @media (max-width: 768px){
+    .admin-table{ display:block; overflow-x:auto; white-space:nowrap; -webkit-overflow-scrolling:touch }
+    .admin-section h1{ font-size:22px }
+    .btn-sm{ font-size:12px; padding:5px 8px }
+    .kpi-grid{ grid-template-columns:repeat(2,1fr) }
+  }
+  @media (max-width: 640px){
+    /* turn quick links into horizontal chip scroller */
+    .admin-dashboard .section-links{
+      flex-wrap:nowrap;
+      overflow-x:auto;
+      padding-bottom:.5rem;
+      -webkit-overflow-scrolling:touch;
+      scrollbar-width:thin;
+    }
+    .admin-dashboard .section-links .btn-link{ flex:0 0 auto; }
+    .admin-dashboard .section-links::-webkit-scrollbar{ height:6px; }
+    .admin-dashboard .section-links::-webkit-scrollbar-thumb{
+      background:#d1d5db; border-radius:999px;
+    }
+    .admin-dashboard .section-links::-webkit-scrollbar-track{ background:transparent; }
+  }
+  @media (max-width: 480px){
+    .dashboard-stats{ gap:1rem }
+    .stat-card{ flex:1 1 100% }
+  }
+  

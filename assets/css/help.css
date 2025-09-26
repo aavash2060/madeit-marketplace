@@ -1,0 +1,164 @@
+/* === HELP & SUPPORT PAGE === */
+
+.support-page {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    color: #222;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .support-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #fafafa;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  }
+  
+  .support-page h1 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #d03d3d;
+    margin-bottom: 20px;
+  }
+  
+  .support-page .intro {
+    font-size: 18px;
+    text-align: center;
+    color: #555;
+    margin-bottom: 40px;
+  }
+  
+  /* === FAQ Section === */
+  
+  .faq-section {
+    margin-bottom: 60px;
+  }
+  
+  .faq-section h2 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+  }
+  
+  .faq-item {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border-left: 4px solid #00bcd4;
+    border-radius: 6px;
+  }
+  
+  .faq-item h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #d03d3d;
+    margin-bottom: 10px;
+  }
+  
+  .faq-item p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+  }
+  
+  .faq-item a {
+    color: #007bff;
+    text-decoration: underline;
+  }
+  
+  /* === Contact Info Section === */
+  
+  .contact-details {
+    background-color: #f8f8f8;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+  }
+  
+  .contact-details h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #222;
+  }
+  
+  .contact-details p {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+  }
+  
+  .contact-details a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .contact-details a:hover {
+    text-decoration: underline;
+  }
+  
+  /* === Contact Form Section === */
+  
+  .contact-form-section {
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  }
+  
+  .contact-form-section h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #222;
+  }
+  
+  .contact-form .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    box-sizing: border-box;
+  }
+  
+  .contact-form textarea {
+    resize: vertical;
+  }
+  
+  .submit-btn {
+    background-color: #d03d3d;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-btn:hover {
+    background-color: #a83232;
+  }
+  
